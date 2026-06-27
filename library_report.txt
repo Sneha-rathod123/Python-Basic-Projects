@@ -1,0 +1,10 @@
+ISBN : 978-93-123456-02
+Title :  Python Programming
+Author :  Reema Thareja
+Status : Available
+----------------------
+ISBN : 978-93-123456-08
+Title :  Computer Networks
+Author : Andrew S. Tanenbaum
+Status : Issued
+----------------------
