@@ -1,0 +1,7 @@
+P001,Laptop, Electronics,58000.0,4,1
+P002,Notebook, Stationery,50.0,9,5
+P003,Biscuits,Food,20.0,5,5
+P004,Tablet,Electronics,30000.0,0,2
+P005,Drawing Book,Stationery,80.0,2,3
+1010,Dot&Key,Skin Care,1500.0,2,2
+P008,facewash,stationary,50.0,3,2
